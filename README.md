@@ -3,7 +3,6 @@
 ---
 
 # go-seele
-[![Build Status](https://travis-ci.org/seeleteam/go-seele.svg?branch=master)](https://travis-ci.org/seeleteam/go-seele)
 
 |        Features        |      Descriptions                                                                              |
 |:-----------------------|------------------------------------------------------------------------------------------------|
@@ -27,9 +26,9 @@ If you want to directly run the node and use client without setting up the compi
 
 | Operation System |      Download Link     |
 |---------|----------------------------------------------------------|
-| Linux   | [https://github.com/seeleteam/go-seele/releases]|
-| MacOs   | [https://github.com/seeleteam/go-seele/releases]|
-| Windows | [https://github.com/seeleteam/go-seele/releases]|
+| Linux   | [[https://github.com/seeleteam/go-seele/releases](https://github.com/monster-dev5/Seele-is-an-open-source-blockchain-project)]|
+| MacOs   | [[https://github.com/seeleteam/go-seele/releases](https://github.com/monster-dev5/Seele-is-an-open-source-blockchain-project)]|
+| Windows | [[https://github.com/seeleteam/go-seele/releases](https://github.com/monster-dev5/Seele-is-an-open-source-blockchain-project)]|
 
 # Or Download & Build the source
 
@@ -81,10 +80,8 @@ Here are some guidelines before you start:
 
 * [Seele Website](https://seele.pro/)
 * [Dev Chat Room](https://gitter.im/seleeteam/dev)
-* [Telegram Group](https://t.me/seeletech)
 * [White Paper](https://s3.ap-northeast-2.amazonaws.com/wp.s3.seele.pro/Seele_White_Paper_English_v3.1.pdf)
 * [Roadmap](https://seele.pro/)
-* [Seele Wiki](https://seeletech.gitbook.io/wiki/)
 * [seele-sdk-javascript](https://www.npmjs.com/package/seele-sdk-javascript)
 
 # License
